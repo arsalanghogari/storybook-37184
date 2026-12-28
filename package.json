@@ -1,0 +1,26 @@
+{
+  "name": "storybook-37184",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.31.0",
+  "scripts": {
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build"
+  },
+  "dependencies": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "devDependencies": {
+    "@storybook/addon-docs": "11.1.0",
+    "@storybook/addon-themes": "11.1.0",
+    "@storybook/react-vite": "11.1.0",
+    "@types/react": "^19.2.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "jsdom": "27.0.0",
+    "storybook": "11.1.0",
+    "typescript": "^5.9.0",
+    "vite": "^7.0.0",
+    "vitest": "4.1.10"
+  }
+}
